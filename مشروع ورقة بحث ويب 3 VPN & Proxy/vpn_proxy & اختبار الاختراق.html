@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>حلقة بحث: اختبار الاختراق وVPN مقابل Proxy — محمد نور الدين الحسين</title>
-  <!-- تبعيات واجهة خارجية: الإصدارات مثبتة هنا؛ عند النشر الإنتاجي يُفضّل استضافة النسخ محلياً أو استخدام SRI موثّقاً رسمياً. -->
+  <!-- حماية الاعتماديات: الإصدارات مثبتة؛ عند النشر على الإنترنت يُفضّل استضافة النسخ محلياً أو استخدام SRI موثّقاً رسمياً. -->
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
   <style>
@@ -70,7 +70,7 @@
 </head>
 <body class="min-h-screen">
 
-  <!-- Soft 3-Tone Academic Top Bar (Deep Navy + Calm Teal + Warm Slate) -->
+  <!-- شريط علوي أكاديمي بألوان هادئة يثبّت أعلى الصفحة -->
   <header class="sticky top-0 z-30 bg-[#161d27] border-b border-slate-800">
     <div class="max-w-5xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
       <div class="flex items-center gap-2.5">
@@ -92,11 +92,11 @@
 
   <main class="max-w-5xl mx-auto px-4 py-8 space-y-8">
 
-    <!-- ==================== VIEW 1: OVERVIEW ==================== -->
+    <!-- العرض الأول: نظرة عامة -->
     <section id="view-overview" class="app-view space-y-6">
       <div class="bg-[#19212c] border border-slate-800 border-t-4 border-t-[#2a9d8f] rounded-xl p-6 md:p-8 space-y-4 shadow-sm">
         <div class="inline-block text-xs font-bold text-teal-300 bg-[#162c2e] border border-[#2a9d8f]/50 px-2.5 py-0.5 rounded-full">
-          مادة ويب 3 / ويب 4 — ورقة بحثية ومختبر تفاعلي
+          مادة ويب 3 — ورقة بحثية ومختبر تفاعلي
         </div>
         <h1 class="text-2xl md:text-3xl font-extrabold text-slate-100 leading-snug">
           اختبار الاختراق (Penetration Testing) ومقارنة VPN مع Proxy
@@ -117,7 +117,7 @@
         </div>
       </div>
 
-      <!-- Two-Column Research Summary with Soft Accent Borders -->
+      <!-- ملخص البحث في عمودين مع حدود لونية هادئة -->
       <div class="grid md:grid-cols-2 gap-5">
         <div class="bg-[#19212c] border border-slate-800 border-r-4 border-r-[#2a9d8f] rounded-xl p-6 space-y-3 shadow-sm">
           <h2 class="text-lg font-extrabold text-slate-100">1. اختبار الاختراق (Penetration Testing)</h2>
@@ -146,7 +146,7 @@
         </div>
       </div>
 
-      <!-- Clean Academic Summary Table -->
+      <!-- جدول أكاديمي منظم لملخص الأرقام -->
       <div class="bg-[#19212c] border border-slate-800 rounded-xl p-5 overflow-x-auto shadow-sm">
         <h3 class="text-sm font-extrabold text-slate-100 mb-3">ملخص الأرقام المرجعية الموثّقة في البحثين (تحديث نوفمبر 2026)</h3>
         <table class="w-full text-xs md:text-sm text-right border-collapse">
@@ -188,7 +188,7 @@
       </div>
     </section>
 
-    <!-- ==================== VIEW 2: PENETRATION TESTING ==================== -->
+    <!-- العرض الثاني: اختبار الاختراق -->
     <section id="view-pentest" class="app-view hidden space-y-6">
       <div class="border-b border-slate-800 pb-3 flex flex-wrap items-end justify-between gap-2">
         <div>
@@ -198,7 +198,7 @@
         <p class="text-xs text-slate-500">NIST SP 800-115 • OWASP Top 10:2025 &amp; WSTG v4.2 • PentestEval &amp; GPT-6 Cyber (نوفمبر 2026)</p>
       </div>
 
-      <!-- Definition & 3-Box Switcher -->
+      <!-- التعريف ومبدّل الأنماط الثلاثة -->
       <div class="grid lg:grid-cols-12 gap-5">
         <div class="lg:col-span-5 bg-[#19212c] border border-slate-800 rounded-xl p-5 space-y-3 shadow-sm">
           <h3 class="text-base font-extrabold text-slate-100">التعريف والهدف (المحاور 1–3)</h3>
@@ -226,7 +226,7 @@
         </div>
       </div>
 
-      <!-- Official 4-Phase NIST SP 800-115 Pipeline -->
+      <!-- مراحل NIST SP 800-115 الأربعة الرسمية -->
       <div class="bg-[#19212c] border border-slate-800 rounded-xl p-5 space-y-4 shadow-sm">
         <div class="flex flex-wrap items-center justify-between gap-2">
           <h3 class="text-base font-extrabold text-slate-100">المراحل الأربع القياسية وفق NIST SP 800-115 (القسم 5.2)</h3>
@@ -243,7 +243,7 @@
         <div id="phaseDetail" class="rounded-lg bg-[#141b24] border border-slate-800 p-4 grid md:grid-cols-12 gap-4 items-center"></div>
       </div>
 
-      <!-- NEW INTERACTIVE DEMO A: PORT & SERVICE SCANNER (DISCOVERY PHASE) -->
+      <!-- تجريب تفاعلي: محاكي فحص المنافذ والخدمات في مرحلة الاستكشاف -->
       <div class="bg-[#19212c] border border-slate-800 border-t-4 border-t-[#2a9d8f] rounded-xl p-5 space-y-4 shadow-sm">
         <div class="flex flex-wrap items-center justify-between gap-3">
           <div>
@@ -261,7 +261,7 @@
         </div>
       </div>
 
-      <!-- INTERACTIVE DEMO B: SQL INJECTION LAB (ATTACK & REMEDIATION PHASE) -->
+      <!-- تجريب تفاعلي: مختبر SQL Injection في مرحلتي الهجوم والمعالجة -->
       <div class="bg-[#19212c] border border-slate-800 border-t-4 border-t-[#2a9d8f] rounded-xl p-5 space-y-4 shadow-sm">
         <div class="flex flex-wrap items-center justify-between gap-3 border-b border-slate-800 pb-3">
           <div>
@@ -317,7 +317,7 @@
         </div>
       </div>
 
-      <!-- Tools & Verified Nov 2026 Benchmarks Chart -->
+      <!-- الأدوات ومخطط البيانات المرجعية الموثقة -->
       <div class="grid lg:grid-cols-12 gap-5">
         <div class="lg:col-span-7 bg-[#19212c] border border-slate-800 rounded-xl p-5 space-y-3 shadow-sm">
           <div class="flex flex-wrap items-center justify-between gap-2">
@@ -352,7 +352,7 @@
       </div>
     </section>
 
-    <!-- ==================== VIEW 3: VPN VS PROXY ==================== -->
+    <!-- العرض الثالث: مقارنة VPN وProxy -->
     <section id="view-vpn" class="app-view hidden space-y-6">
       <div class="border-b border-slate-800 pb-3 flex flex-wrap items-end justify-between gap-2">
         <div>
@@ -362,7 +362,7 @@
         <p class="text-xs text-slate-500">NIST SP 800-77r1 • IETF RFC 1928 • MDPI Computers 2025 • MDPI Cryptography &amp; VPNBench 2026</p>
       </div>
 
-      <!-- Simple Two-Column Concept Cards -->
+      <!-- بطاقات مفاهيمية بسيطة في عمودين -->
       <div class="grid md:grid-cols-2 gap-5">
         <div class="bg-[#19212c] border border-slate-800 border-t-4 border-t-amber-600/80 rounded-xl p-5 space-y-2 shadow-sm">
           <div class="flex items-center justify-between">
@@ -385,7 +385,7 @@
         </div>
       </div>
 
-      <!-- NEW INTERACTIVE DEMO C: OSI LAYER & APP COVERAGE INSPECTOR -->
+      <!-- تجريب تفاعلي: مستكشف طبقات OSI ونطاق تغطية التطبيقات -->
       <div class="bg-[#19212c] border border-slate-800 border-t-4 border-t-[#4f83b3] rounded-xl p-5 space-y-4 shadow-sm">
         <div class="flex flex-wrap items-center justify-between gap-2">
           <div>
@@ -404,7 +404,7 @@
         </div>
       </div>
 
-      <!-- INTERACTIVE DEMO D: PACKET SNIFFER SIMULATOR -->
+      <!-- تجريب تفاعلي: محاكي لاقط الحزم -->
       <div class="bg-[#19212c] border border-slate-800 border-t-4 border-t-[#2a9d8f] rounded-xl p-5 space-y-5 shadow-sm">
         <div class="flex flex-wrap items-center justify-between gap-3 border-b border-slate-800 pb-3">
           <div>
@@ -467,7 +467,7 @@
         </div>
       </div>
 
-      <!-- Verified Peer-Reviewed Benchmarks & Pricing -->
+      <!-- بيانات الأداء والأسعار الموثقة والمراجعة -->
       <div class="grid lg:grid-cols-12 gap-5">
         <div class="lg:col-span-6 bg-[#19212c] border border-slate-800 rounded-xl p-5 space-y-3 shadow-sm">
           <div class="flex flex-wrap items-center justify-between gap-2">
@@ -501,7 +501,7 @@
         </div>
       </div>
 
-      <!-- Comparison Table -->
+      <!-- جدول المقارنة -->
       <div class="bg-[#19212c] border border-slate-800 rounded-xl p-5 overflow-x-auto shadow-sm">
         <h3 class="text-base font-extrabold text-slate-100 mb-3">جدول المقارنة مع البدائل (المحور 7)</h3>
         <table class="w-full text-xs md:text-sm text-right border-collapse">
@@ -548,14 +548,14 @@
       </div>
     </section>
 
-    <!-- ==================== VIEW 4: QUIZ, FLIP CARDS & REFERENCES ==================== -->
+    <!-- العرض الرابع: الاختبار والبطاقات والمراجع -->
     <section id="view-refs" class="app-view hidden space-y-6">
       <div class="border-b border-slate-800 pb-3">
         <h2 class="text-2xl font-extrabold text-slate-100">الأسئلة التفاعلية والمراجع العلمية</h2>
         <p class="text-xs text-slate-500 mt-1">بطاقات المراجعة القابلة للقلب، واختبار الفهم السريع، والمصادر الرسمية المحكّمة</p>
       </div>
 
-      <!-- RESTORED: Clean Light-Mode Interactive Flip Flashcards -->
+      <!-- بطاقات مراجعة تفاعلية قابلة للقلب -->
       <div class="space-y-3">
         <div>
           <h3 class="text-base font-extrabold text-slate-100">بطاقات الأسئلة والأجوبة التفاعلية (اضغط على البطاقة لقلبها)</h3>
@@ -564,7 +564,7 @@
         <div id="flashcardsGrid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-4"></div>
       </div>
 
-      <!-- Interactive Quiz Section -->
+      <!-- قسم الاختبار التفاعلي -->
       <div class="bg-[#19212c] border border-slate-800 rounded-xl p-5 space-y-4 shadow-sm">
         <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-800 pb-3">
           <h3 class="text-base font-extrabold text-slate-100">اختبار الفهم السريع (5 أسئلة اختيار من متعدد)</h3>
@@ -576,7 +576,7 @@
         <div id="quizContainer" class="space-y-4"></div>
       </div>
 
-      <!-- Grounded Academic References -->
+      <!-- المراجع الأكاديمية والروابط العلمية -->
       <div class="bg-[#19212c] border border-slate-800 rounded-xl p-5 space-y-4 shadow-sm">
         <div class="flex flex-wrap items-center justify-between gap-2">
           <h3 class="text-base font-extrabold text-slate-100">المصادر الرسمية والأوراق البحثية المحكّمة</h3>
@@ -593,7 +593,7 @@
   </main>
 
   <footer class="border-t border-slate-800 mt-10 py-5 text-center text-xs text-slate-400 bg-[#161d27]">
-    إعداد الطالب: <strong class="text-slate-100">محمد نور الدين الحسين</strong> • بإشراف: <strong class="text-slate-100">المهندس عبد الله الحاج عمر</strong> • مادة ويب 3 / ويب 4
+    إعداد الطالب: <strong class="text-slate-100">محمد نور الدين الحسين</strong> • بإشراف: <strong class="text-slate-100">المهندس عبد الله الحاج عمر</strong> • مادة ويب 3
   </footer>
 
   <script>
@@ -767,7 +767,7 @@
     let quizAnswers = {};
     let portScanTimer = null;
 
-    // Navigation
+    // التنقل بين أقسام العرض
     function switchTab(tabId) {
       document.querySelectorAll(".app-view").forEach(v => v.classList.add("hidden"));
       const target = document.getElementById("view-" + tabId);
@@ -787,7 +787,7 @@
     document.querySelectorAll(".nav-btn").forEach(btn => btn.addEventListener("click", () => switchTab(btn.dataset.tab)));
     document.querySelectorAll(".jump-btn").forEach(btn => btn.addEventListener("click", () => switchTab(btn.dataset.jump)));
 
-    // 3-Box Switcher
+    // مبدّل الأنماط الثلاثة
     function renderBoxMode(modeKey) {
       const data = BOX_MODES[modeKey];
       document.querySelectorAll(".box-mode-btn").forEach(btn => {
@@ -812,7 +812,7 @@
     document.querySelectorAll(".box-mode-btn").forEach(btn => btn.addEventListener("click", () => renderBoxMode(btn.dataset.box)));
     renderBoxMode("black");
 
-    // 4-Phase NIST Stepper
+    // عرض مراحل NIST الأربع
     function renderPhase(idx) {
       const p = NIST_PHASES[idx];
       document.getElementById("phaseBadge").textContent = `المرحلة ${idx + 1} من 4`;
@@ -836,7 +836,7 @@
     document.querySelectorAll(".phase-btn").forEach(btn => btn.addEventListener("click", () => renderPhase(Number(btn.dataset.phase))));
     renderPhase(0);
 
-    // NEW DEMO A: Port Scanner Simulator
+    // التجريب الأول: محاكي فحص المنافذ
     function renderPortCards(scannedCount) {
       const grid = document.getElementById("portScanGrid");
       grid.innerHTML = SCAN_PORTS.map((item, idx) => {
@@ -883,8 +883,8 @@
       }, 260);
     });
 
-    // مختبر SQL Injection تعليمياً فقط: لا توجد قاعدة بيانات أو طلب خادم أو مصادقة هنا.
-    // النمط الآمن المعروض هو مبدأ Prepared Statements؛ وهذا لا يعدّ حماية مضافة لموقع حقيقي دون تنفيذ قاعدة بيانات فعلية.
+    // هذا المختبر تعليمي فقط ولا يتصل بقاعدة بيانات أو خادم أو نظام مصادقة حقيقي.
+    // المعالجة الآمنة المعروضة توضح مبدأ الاستعلامات المعلّمة، وليست حماية مضافة لموقع إنتاجي.
     const sqliUser = document.getElementById("sqliUser");
     const sqliPass = document.getElementById("sqliPass");
     const liveSqlPreview = document.getElementById("liveSqlPreview");
@@ -894,9 +894,11 @@
       const u = sqliUser.value;
       const p = sqliPass.value;
       if (!sqliPatched) {
+        // يعرض المعاينة كنص فقط ولا ينفّذ الاستعلام أو يرسل الإدخال إلى خادم.
         liveSqlPreview.textContent = `SELECT id, username, role FROM users WHERE username = '${u}' AND password = '${p}'`;
         liveSqlPreview.className = "ltr-code text-xs text-rose-400 break-all leading-relaxed";
       } else {
+        // توضيح تعليمي للاستعلام المعلّم، وليس اتصالاً فعلياً بقاعدة بيانات.
         liveSqlPreview.textContent = `cursor.execute("SELECT id, username, role FROM users WHERE username = ? AND password = ?", (${JSON.stringify(u)}, ${JSON.stringify(p)}))`;
         liveSqlPreview.className = "ltr-code text-xs text-teal-400 break-all leading-relaxed";
       }
@@ -915,7 +917,7 @@
     function appendTerminal(text, colorClass = "text-slate-200") {
       const div = document.createElement("div");
       div.className = colorClass;
-      // حماية من XSS: يتم عرض النص المدخل كنص فقط، ولا يتم تفسيره كـ HTML.
+      // حماية من إدراج HTML الضار: يعرض النص المدخل كنص فقط ولا يُفسر كـ HTML.
       div.textContent = text;
       sqliTerminal.appendChild(div);
       sqliTerminal.scrollTop = sqliTerminal.scrollHeight;
@@ -965,7 +967,7 @@
     });
     updateSqlPreview();
 
-    // Pentest Tools Filter
+    // تصفية أدوات اختبار الاختراق
     function renderPentestTools(filter) {
       document.querySelectorAll(".pfilter-btn").forEach(btn => {
         const active = btn.dataset.pfilter === filter;
@@ -978,6 +980,7 @@
       document.getElementById("pentestToolsList").innerHTML = list.map(t => `
         <div class="rounded-lg bg-[#141b24] border border-slate-800 p-3 space-y-1">
           <div class="flex flex-wrap items-center justify-between gap-2">
+            <!-- حماية فتح الرابط: منع الصفحة الخارجية من التحكم بالصفحة الأصلية أو تمرير مرجعها. -->
             <a href="${t.url}" target="_blank" rel="noopener noreferrer" class="font-bold text-teal-300 hover:underline text-sm">${t.name} ↗</a>
             <span class="text-xs font-medium text-slate-400">${t.badge}</span>
           </div>
@@ -989,7 +992,7 @@
     document.querySelectorAll(".pfilter-btn").forEach(btn => btn.addEventListener("click", () => renderPentestTools(btn.dataset.pfilter)));
     renderPentestTools("all");
 
-    // Pentest Chart (Updated Nov 2026 Benchmarks)
+    // مخطط اختبار الاختراق والبيانات المرجعية
     function initPentestChart(datasetKey = "gpt6") {
       document.querySelectorAll(".pmetric-btn").forEach(btn => {
         const active = btn.dataset.pmetric === datasetKey;
@@ -1050,7 +1053,7 @@
     }
     document.querySelectorAll(".pmetric-btn").forEach(btn => btn.addEventListener("click", () => initPentestChart(btn.dataset.pmetric)));
 
-    // NEW DEMO C: OSI Layer & App Coverage Inspector
+    // التجريب الثالث: مستكشف طبقات OSI ونطاق الحماية
     function renderOsiDemo(mode) {
       document.querySelectorAll(".osi-btn").forEach(btn => {
         const active = btn.dataset.osi === mode;
@@ -1100,7 +1103,7 @@
     document.querySelectorAll(".osi-btn").forEach(btn => btn.addEventListener("click", () => renderOsiDemo(btn.dataset.osi)));
     renderOsiDemo("vpn");
 
-    // VPN vs Proxy Packet Sniffer Simulator
+    // التجريب الرابع: محاكي لاقط الحزم بين VPN وProxy
     function pseudoEncryptHex(str) {
       let out = "";
       for (let i = 0; i < str.length; i++) {
@@ -1202,7 +1205,7 @@
     document.getElementById("sendPacketBtn").addEventListener("click", () => runPacketSimulation(true));
     setVpnMode("proxy");
 
-    // VPN Tools Filter
+    // تصفية أدوات VPN وProxy
     function renderVpnTools(filter) {
       document.querySelectorAll(".vfilter-btn").forEach(btn => {
         const active = btn.dataset.vfilter === filter;
@@ -1214,6 +1217,7 @@
       document.getElementById("vpnToolsList").innerHTML = list.map(t => `
         <div class="rounded-lg bg-[#141b24] border border-slate-800 p-3 space-y-1">
           <div class="flex flex-wrap items-center justify-between gap-2">
+            <!-- حماية فتح الرابط: يمنع الرابط الخارجي من الوصول إلى الصفحة الأصلية أو تمرير مرجعها. -->
             <a href="${t.url}" target="_blank" rel="noopener noreferrer" class="font-bold text-sky-300 hover:underline text-sm">${t.name} ↗</a>
             <span class="text-xs font-medium text-slate-400">${t.badge}</span>
           </div>
@@ -1225,7 +1229,7 @@
     document.querySelectorAll(".vfilter-btn").forEach(btn => btn.addEventListener("click", () => renderVpnTools(btn.dataset.vfilter)));
     renderVpnTools("all");
 
-    // VPN Chart
+    // مخطط VPN وProxy
     function initVpnChart(datasetKey) {
       document.querySelectorAll(".vmetric-btn").forEach(btn => {
         const active = btn.dataset.vmetric === datasetKey;
@@ -1287,7 +1291,7 @@
     }
     document.querySelectorAll(".vmetric-btn").forEach(btn => btn.addEventListener("click", () => initVpnChart(btn.dataset.vmetric)));
 
-    // Flip Flashcards (Clean Light Academic Style)
+    // بطاقات المراجعة القابلة للقلب
     function renderFlashcards() {
       const grid = document.getElementById("flashcardsGrid");
       grid.innerHTML = FLASHCARDS.map((card, i) => `
@@ -1312,7 +1316,7 @@
       });
     }
 
-    // Quiz & References
+    // الاختبار والمراجع
     function renderQuiz() {
       const container = document.getElementById("quizContainer");
       container.innerHTML = QUIZ_DATA.map((item, qIdx) => {
@@ -1366,6 +1370,7 @@
       });
       const list = REFERENCES.filter(r => filter === "all" || r.cat === filter);
       document.getElementById("referencesList").innerHTML = list.map(r => `
+        <!-- حماية فتح المرجع: يمنع الرابط الخارجي من التحكم بالصفحة الأصلية أو الكشف عن سياقها. -->
         <a href="${r.url}" target="_blank" rel="noopener noreferrer" class="block rounded-lg bg-[#141b24] border border-slate-800 hover:border-teal-500 p-3 transition">
           <div class="font-bold text-slate-100 leading-snug">${r.title} ↗</div>
           <div class="text-teal-400 mt-1">${r.org}</div>
